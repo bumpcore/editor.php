@@ -138,6 +138,6 @@ return $config
     ])
     ->setFinder(
         PhpCsFixer\Finder::create()
-            ->exclude('vendor')
+            ->exclude(['vendor', 'resources/php'])
             ->in(__DIR__)
     );
