@@ -7,6 +7,22 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-XX
+
+### Fixed
+
+- Fixed `Purifier::stripAttributes()` corrupting UTF-8 characters such as emoji and `&nbsp;` (#77, #78).
+
+### Removed
+
+- Dropped support for Laravel 10 and 11. Supported versions are now Laravel 12 and 13.
+- Dropped support for PHP 8.1 and 8.2. The minimum PHP version is now 8.3.
+
+### Changed
+
+- Updated dev tooling to PHPStan 2, Pest 3/4, and Orchestra Testbench 10/11.
+- Updated the CI matrix to PHP 8.3 ~ 8.5 on Laravel 12 and 13, and bumped GitHub Actions versions.
+
 ## [1.3.0] - 2026-04-06
 
 ### Added
@@ -134,7 +150,8 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 - Added Laravel service provider, cast, block generator command, and Blade views.
 - Added package metadata, README, and MIT license.
 
-[Unreleased]: https://github.com/bumpcore/editor.php/compare/v1.3.0...HEAD
+[Unreleased]: https://github.com/bumpcore/editor.php/compare/v1.4.0...HEAD
+[1.4.0]: https://github.com/bumpcore/editor.php/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/bumpcore/editor.php/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/bumpcore/editor.php/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/bumpcore/editor.php/compare/v1.0.0...v1.1.0

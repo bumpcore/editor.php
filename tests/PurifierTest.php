@@ -19,3 +19,10 @@ test(
     fn () => expect(Purifier::stripTags('<div class="unwanted">content <a href="index.html">index</a></div>', ['a']))
         ->toEqual('content <a href="index.html">index</a>')
 );
+
+test(
+    'Keeps UTF-8 characters intact while stripping attributes',
+    fn () => expect(Purifier::stripAttributes('Meet the new&nbsp;<a href="index.html" class="unwanted">Editör</a> 🤓', 'a', ['href']))
+        ->toEqual("Meet the new\u{00A0}<a href=\"index.html\">Editör</a> 🤓")
+        ->and(mb_check_encoding(Purifier::stripAttributes('Şükrü 🤓', 'a'), 'UTF-8'))->toBeTrue()
+);
