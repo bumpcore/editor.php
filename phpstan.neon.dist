@@ -14,4 +14,7 @@ parameters:
 		- "#Call to an undefined method BumpCore\\\\EditorPhp\\\\EditorPhp::getParagraphs\\(\\).#"
 		- "#Variable \\$data might not be defined.#"
 		- "#Unreachable statement - code above always terminates.#"
+		-
+			message: "#Call to an undefined method Pest\\\\PendingCalls\\\\TestCall::get\\(\\)#"
+			path: tests/Laravel/EditorPhpTest.php
 	reportUnmatchedIgnoredErrors: false
